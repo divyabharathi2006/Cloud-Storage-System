@@ -1,5 +1,5 @@
-﻿# Cloud Rdx
-
+## Cloud Storage System
+![CLoud StOrage SysTem](banner.png)
 Cloud Rdx is a Python/Flask file-storage application with account management, a browser-based file manager, and administrator controls. It stores files on the application host by default, with optional integrations for OAuth sign-in, upload scanning, payments, and Azure Blob Storage. Windows packaging is provided both for a hosted-site desktop client and for a bundled standalone application.
 
 > **Important:** Cloud Rdx is application software, not a managed cloud-storage service. Review [`SECURITY.md`](SECURITY.md) before exposing it to a network or using it with real data. The documented controls are not a security certification.
@@ -72,7 +72,7 @@ desktop-application/                Bundled standalone Windows application
 installer/                           Windows installer build
 SECURITY.md                          Security controls and deployment limitations
 ```
-
+![Sytem Architecture Diagram](diagram.png)
 Runtime `storage/` data and generated build output are ignored by `.gitignore`. Check that no private data has already been committed before publishing.
 
 ## Requirements
