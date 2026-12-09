@@ -43,36 +43,6 @@
 
 ---
 
-# 📑 Table of Contents
-
-<details open>
-<summary><b>Explore Documentation</b></summary>
-
-- [Overview](#-overview)
-- [Features](#-features)
-- [Latest Improvements](#-latest-product-improvements)
-- [Technology Stack](#-technology-stack)
-- [Architecture](#-architecture)
-- [Repository Structure](#-repository-structure)
-- [Requirements](#-requirements)
-- [Installation](#-installation)
-- [Configuration](#-configuration)
-- [Azure Sync Worker](#-optional-azure-sync-worker)
-- [Routes and API](#-routes-and-endpoints)
-- [Database and Storage](#️-database-and-file-storage)
-- [Screenshots](#-screenshots)
-- [Testing](#-tests)
-- [Desktop Applications](#️-desktop-applications)
-- [Security](#-security-and-deployment)
-- [Troubleshooting](#-troubleshooting)
-- [Future Improvements](#️-future-improvements)
-- [Author](#-author)
-- [License](#-license)
-
-</details>
-
----
-
 # ✨ Overview
 
 **Cloud Rdx** is a self-hosted file-storage application developed using Python and Flask.
